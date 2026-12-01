@@ -1,0 +1,19 @@
+---
+layout: post
+title:  "Alpaca: An Interactive Platform for Social Robot Navigation"
+date:   2026-12-01 01:51:53 +00:00
+image: /images/goyal2027alpaca.webp
+categories: research
+year: 2027
+venue_short: "HRI '27"
+venue: "Proceedings of the ACM/IEEE International Conference on Human-Robot Interaction (HRI)"
+authors: "Pranav Goyal, Jiamu Liu, Andrew Stratton, Tisha Jain, and Christoforos Mavrogiannis"
+author: "Christoforos Mavrogiannis"
+note:
+note: 
+# project: https://sites.google.com/view/prl-hound
+code: 
+video:
+pdf: TBD
+---
+We present Alpaca, an open, full-stack mobile platform to support benchmarking in social robot navigation and interactive deployments in public spaces.
