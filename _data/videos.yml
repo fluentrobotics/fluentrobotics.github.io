@@ -37,6 +37,10 @@
   venue: RSS 2024
   url: /pubs/talia2024hound
   embed: https://drive.google.com/file/d/1ARGlUoeHWp4Y9YxNnNTBuCj0uZUOtzyo/preview
+- title: "Electrostatic braking for dexterous manipulation"
+  venue: IJRR 2024
+  url: /pubs/lancaster2024brakes
+  youtube: XQ68OvDI3Hw
 - title: "From crowd motion prediction to robot navigation in crowds"
   venue: IROS 2023
   url: /pubs/poddar2023pred2nav
@@ -66,10 +70,6 @@
   venue: IROS 2022
   url: /pubs/lancaster2022optical
   youtube: 9iaLuM-N2VE
-- title: "Electrostatic braking for dexterous manipulation"
-  venue: IJRR 2024
-  url: /pubs/lancaster2024brakes
-  youtube: XQ68OvDI3Hw
 - title: "Telemanipulation with Chopsticks"
   venue: IROS 2020
   url: /pubs/ke2020chopsticks
