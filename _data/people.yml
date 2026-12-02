@@ -55,6 +55,24 @@ students:
     affiliation: Robotics, University of Michigan
     github: https://github.com/danielliujm
     email: dliujm AT umich dot edu
+  - name: Hyoungju Lim
+    photo: /tn/images/default.jpg
+    role: M.S. student
+    affiliation: Robotics, University of Michigan
+    github: TBD
+    email: hyoungju AT umich dot edu
+  - name: Yichen Lin
+    photo: /tn/images/default.jpg
+    role: M.S. student
+    affiliation: Robotics, University of Michigan
+    github: TBD
+    email: yichlin AT umich dot edu
+  - name: Gurshaan Singh
+    photo: /tn/images/gurshaan.jpeg
+    role: B.S. student
+    affiliation: Robotics, University of Michigan
+    website: https://www.linkedin.com/in/gurshaan-singh1/
+    email: gurshaan AT umich dot edu
 
 # Plain text, one line per person, newest first.
 alumni:
