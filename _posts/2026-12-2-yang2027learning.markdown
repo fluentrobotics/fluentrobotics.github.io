@@ -14,6 +14,6 @@ note:
 # project: https://sites.google.com/view/prl-hound
 code: 
 video:
-pdf: TBD
+pdf: https://arxiv.org/pdf/2609.25351
 ---
 We present PROACT, a control framework for human-robot collaborative transport based on a model of collaborative behavior prediction trained on human data.

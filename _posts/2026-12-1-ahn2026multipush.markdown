@@ -14,6 +14,6 @@ note:
 # project: https://sites.google.com/view/prl-hound
 code: 
 video:
-pdf: https://arxiv.org/abs/2609.27005
+pdf: https://arxiv.org/pdf/2609.27005
 ---
 We present MultiPush, a reinforcement-learning based framework that jointly schedules pushing tasks and allocates them to a team of car-like robots. We demonstrated MultiPush on a real-world task with 12 objects and two or three 1/10-scale racecars.
