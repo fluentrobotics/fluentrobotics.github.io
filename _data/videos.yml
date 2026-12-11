@@ -2,7 +2,7 @@
 # Each video links to its paper: "url" can be a paper page (/pubs/...) or a PDF/external link.
 
 - title: "Alpaca: An Interactive Platform for Social Robot Navigation"
-  venue: ICRA 2026
+  venue: HRI 2026
   url: /pubs/goyal2027alpaca
   youtube: LNSaX0O4Uvg
 - title: "Bi3: A Biplatform, Bicultural, Biperson Dataset for Social Robot Navigation"

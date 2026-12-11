@@ -5,7 +5,7 @@
 
 pi:
   - name: Christoforos Mavrogiannis
-    page: /people/christoforos-mavrogiannis   # profile page (people/christoforos-mavrogiannis.md)
+    # page: /people/christoforos-mavrogiannis   # profile page (people/christoforos-mavrogiannis.md)
     photo: /tn/images/christoforos.jpg
     role: Assistant Professor
     affiliation: Department of Robotics, University of Michigan
