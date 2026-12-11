@@ -1,6 +1,10 @@
 # Videos shown on /videos, in order. Use "youtube" for a YouTube video ID, or "embed" for any other embeddable URL.
 # Each video links to its paper: "url" can be a paper page (/pubs/...) or a PDF/external link.
 
+- title: "Alpaca: An Interactive Platform for Social Robot Navigation"
+  venue: ICRA 2026
+  url: /pubs/goyal2027alpaca
+  youtube: LNSaX0O4Uvg
 - title: "Bi3: A Biplatform, Bicultural, Biperson Dataset for Social Robot Navigation"
   venue: ICRA 2026
   url: /pubs/stratton2026bi3

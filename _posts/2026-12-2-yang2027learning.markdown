@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Alpaca: An Interactive Platform for Social Robot Navigation"
+title:  "Learning from Humans for Proactive Assistance in Human-Robot Collaborative Transport"
 date:   2026-12-01 01:51:53 +00:00
 image: /images/yang2027learning.webp
 categories: research
